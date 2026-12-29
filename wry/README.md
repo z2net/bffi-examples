@@ -9,6 +9,10 @@ marshal-and-wait (`bffi::invoke_wait`) - which serves BOTH callback
 tables since Phase 3.5: a JS-bound handle (`bffi_callback_bind`)
 is invoked directly, no adapter glue needed.
 
+For candidate acceptance, run the separate [interactive Windows WebView2
+G5 procedure](g5/README.md). It requires an explicit bffi-rs checkout and
+does not run under `bun test` or replace the published-package e2e below.
+
 ## File map
 
 ```
